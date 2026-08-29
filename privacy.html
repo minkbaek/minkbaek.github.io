@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>paper-bot — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem;
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .sub { color: #6b7280; margin-top: 0; }
+  code { background: rgba(127,127,127,.15); padding: .1em .35em; border-radius: 3px; }
+  footer { margin-top: 2.5rem; font-size: .9rem; color: #6b7280; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="sub">paper-bot · last updated 29 August 2026</p>
+
+<p>paper-bot is a personal, single-user automation that summarizes newly published
+research papers and saves each daily digest as a Markdown file in the author's own
+Google Drive. It has no other users, no accounts, and no server that receives data
+from anyone.</p>
+
+<h2>What data the app accesses</h2>
+<p>The app requests a single Google OAuth scope,
+<code>https://www.googleapis.com/auth/drive.file</code>. This scope grants access only
+to files the app itself creates. The app uses it to create and update digest files in
+one folder chosen by the author. It cannot read, modify, or list any other file in the
+Google Drive account, and it does not access Gmail, Contacts, Calendar, or any other
+Google service.</p>
+
+<h2>What data the app collects</h2>
+<p>None. The app collects no personal information from anyone. It does not have
+visitors, does not use cookies or analytics, and does not build profiles. The only
+information it handles is publicly available paper metadata (titles, abstracts, and
+links) retrieved from bioRxiv, PubMed, and arXiv.</p>
+
+<h2>What data the app stores, and where</h2>
+<p>Generated digests are stored in two places, both belonging to the author: a private
+Git repository, and one folder in the author's own Google Drive. The OAuth credentials
+used to write to Drive are stored as environment variables in the author's own
+execution environment. Nothing is stored on any third-party server operated by this
+app, because no such server exists.</p>
+
+<h2>Sharing</h2>
+<p>No data is sold, shared, or transferred to any third party. Data obtained through
+Google APIs is not used to train generalized artificial-intelligence or machine-learning
+models. Use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Retention and deletion</h2>
+<p>Digest files remain in the author's Drive folder until the author deletes them.
+Access can be revoked at any time from
+<a href="https://myaccount.google.com/permissions">Google Account permissions</a>,
+which immediately and permanently ends the app's ability to write to Drive.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:minkbaek@gmail.com">minkbaek@gmail.com</a></p>
+
+<footer><p><a href="index.html">← paper-bot</a></p></footer>
+</body>
+</html>
